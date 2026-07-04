@@ -1,0 +1,5 @@
+Machine learning-based prediction of antimicrobial resistance and identification of AMR-related SNPs in Mycobacterium tuberculosis
+
+Identification of Antibiotic Resistance Genes Using the Comprehensive Antibiotic Resistance Database (CARD)
+
+Genomic and Computational Analysis Unveils Bacteriocin Based Therapeutics against Clinical Mastitis Pathogens in Dairy Cows
